@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<!-- <div class="center">
+    <image src="/assets/images/arch.png" height=100>
+</div> -->
+<div class="center">
+    <h1 style="margin-bottom: 15px;">{{ page.title }}</h1>
+    <div style="display: flex; gap: 10px;">
+        <div style="flex: 1;">
+            {{ page.subtitle }}
+        </div>
+        <div style="text-align: right; flex: 1;">
+            {{ page.date | date_to_string }}
+        </div>
+    </div>
+    <hr>
+</div>
+<div class="center">
+    <article class="post">
+        {{ content }}
+    </article>
+</div>
