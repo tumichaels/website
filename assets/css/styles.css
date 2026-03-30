@@ -2,25 +2,46 @@ d {
     width: 4em;
 }
 
-body {
-    display: block;
-}
-
-li + li {
-    margin-top: 8px;
-}
-
-.post-list {
-    display: flex;
-    margin: 0.25em;
-}
-
+/************************************************
+        GENERAL STYLING
+*************************************************/
 .center {
     max-width: 670px;
     margin: 0 auto;
     padding: 0 15px;
     display: block;
 }
+
+body {
+    display: block;
+}
+
+.section-title {
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    text-align: center;
+}
+
+
+/************************************************
+        POST STYLING
+*************************************************/
+
+.post-list {
+    display: flex;
+    margin: 0.25em;
+}
+
+li + li {
+    margin-top: 8px;
+}
+
+/************************************************
+        FORM STYLING
+*************************************************/
 
 form {
     box-sizing: border-box;
