@@ -1,82 +1,98 @@
-d {
-    width: 4em;
-}
-
-/************************************************
-        GENERAL STYLING
-*************************************************/
-.center {
-    max-width: 670px;
-    margin: 0 auto;
-    padding: 0 15px;
-    display: block;
+html,
+body {
+    font-family: "helvetica neue", arial, sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    display: block;
-    font-family: sans-serif;
-    font-size: 1.125rem;
-    line-height: 1.5;
-}
-
-.section-title {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-nav {
-    text-align: center;
+h1, h2 {
+    margin: 0;
+    padding: 0;
 }
 
-.nav-link {
-    text-decoration: underline;
+h1 {
+    font-size: 26px;
 }
 
-.nav-active {
-    color: green;
-    text-decoration: none;
+h2 {
+    font-size: 20px;
 }
 
-
-/************************************************
-        POST STYLING
-*************************************************/
-
-.post-list {
-    display: flex;
-    margin: 0.25em;
-}
-
-li + li {
+ul {
     margin-top: 8px;
 }
 
-/************************************************
-        FORM STYLING
-*************************************************/
-
-form {
-    box-sizing: border-box;
+.header-nav {
+    font-weight: bold;
+    font-size: 32px;
+    color: black;
+    text-decoration: none;
 }
 
-input {
+.header-nav:hover {
+    color: rgb(115, 115, 115);
+}
+
+.center-div {
+    max-width: 800px;
     width: 100%;
-    padding: 5px;
-    margin-bottom: 10px;
+    margin: 0 auto;
+    padding: 20px 15px 0 15px;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1; 
 }
 
-textarea {
-    width: 100%;
-    margin-bottom: 10px;
-    height: 25ch;
-    box-sizing: border-box;
+.content {
+    flex: 1;
+    margin-top: 30px;
+    /* margin-top: 50px; */
 }
 
-input[type="submit"] {
+.infocard {
+    display: flex;
+    gap: 12px;
+    align-items: start;
+}
+
+.infocard-text {
+    flex-grow: 1; 
     display: block;
-    width: 120px;
-    margin-left: auto;
-    margin-right: 0px;
 }
 
+.infocard-name {
+    font-weight: bold;
+    font-size: 32pt;
+}
+
+.infocard-section-header {
+    font-weight: bold;
+    font-size: 14pt;
+}
+
+.postlist {
+    margin-top: 10px;
+}
+
+.postlist-entry {
+    display: flex;
+}
+
+.postlist-date {
+    width: 100px;
+}
+
+footer {
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    padding-bottom: 30px;
+}

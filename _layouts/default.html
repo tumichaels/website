@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-us">
-    <head>
-        <link rel="stylesheet" href="/assets/css/styles.css">
-        <meta charset="utf-8" />
-        <title>{{ page.title }}</title>
-    </head>
-    <body>
-        <div class="center">
-            {% include nav.html %}
-            {{ content }}
+
+<head>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <meta charset="utf-8" />
+    <title>{{ page.title }}</title>
+</head>
+
+<body>
+    <div class="center-div">
+        {% include header.html %}
+        <div class="content">
+            {{content}}
         </div>
-    </body>
+        {% include footer.html %}
+    </div>
+</body>
 </html>
